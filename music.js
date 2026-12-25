@@ -1,7 +1,7 @@
 const music = document.getElementById("background-music");
 const savedTime = Number(localStorage.getItem("musicTime") || 0);
-const buttonSound = new Audio("../All websites SFX, VFX/005_MainUI_Confirm_a_v1.mp3");
-const hoverSound = new Audio("../All websites SFX, VFX/003_MainUI_MouseOver_a_v1.mp3");
+const buttonSound = new Audio("005_MainUI_Confirm_a_v1.mp3");
+const hoverSound = new Audio("003_MainUI_MouseOver_a_v1.mp3");
 buttonSound.preload = "auto";
 hoverSound.preload = "auto";
 

@@ -18,7 +18,7 @@ async function loadTrack() {
 
     try {
         const res = await fetch(
-            `https://itunes.apple.com/lookup?id=${encodeURIComponent(trackId)}&country=us`
+            `https://itunes.apple.com/lookup?id=${encodeURIComponent(trackId)}&country=fr`
         );
 
         if (!res.ok) {
@@ -32,7 +32,7 @@ async function loadTrack() {
         }
 
         const song = data.results[0];
-
+        document.title = song.trackName;
         // Hiển thị thông tin
         document.getElementById("track-name").textContent =
             song.trackName;

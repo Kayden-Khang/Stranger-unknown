@@ -11,6 +11,7 @@
 }
 
 body {
+    display: flex;
     margin: 0;
     min-height: 100vh;
     padding: 32px;
@@ -21,7 +22,7 @@ body {
 
 .music-detail {
     width: min(1100px, 100%);
-    margin: 0 auto;
+    margin: auto;
     padding: 28px;
     border: 1px solid var(--border);
     border-radius: 20px;

@@ -111,7 +111,7 @@ async function loadMusic() {
 
     try {
         const res = await fetch(
-            "https://itunes.apple.com/search?term=pop+hits&limit=20&entity=song&country=jp"
+            "https://itunes.apple.com/search?term=pop+hits&limit=20&entity=song&country=fr"
         );
 
         if (!res.ok) {

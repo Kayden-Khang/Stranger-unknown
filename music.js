@@ -20,11 +20,17 @@ function startMusic() {
   });
 }
 
+function saveMusicTime() {
+  localStorage.setItem("musicTime", music.currentTime);
+}
+
 startMusic();
 
 music.addEventListener("timeupdate", () => {
-  localStorage.setItem("musicTime", music.currentTime);
+  saveMusicTime(); // Save the current position so it can be resumed on another page.
 });
+
+window.addEventListener("pagehide", saveMusicTime);
 
 document.addEventListener("click", () => {
   startMusic();
@@ -32,7 +38,7 @@ document.addEventListener("click", () => {
 
 document.addEventListener("pointerover", (event) => {
   // Play the hover sound when entering a navigation button or product card.
-  const hoverTarget = event.target.closest(".nav-button, .product-card, .play-button, .back-link");
+  const hoverTarget = event.target.closest(".nav-button, .products-grid, .play-button, .back-link, .product-card");
   if (!hoverTarget || hoverTarget.contains(event.relatedTarget)) {
     return;
   }
@@ -42,7 +48,7 @@ document.addEventListener("pointerover", (event) => {
 });
 
 document.addEventListener("click", (event) => {
-  const clickedElement = event.target.closest(".nav-button, .product-card, .play-button, .back-link");
+  const clickedElement = event.target.closest(".nav-button, .product-card, .play-button, .back-link, .products-grid");
   if (!clickedElement) {
     return;
   }
@@ -63,6 +69,11 @@ document.addEventListener("click", (event) => {
     buttonSound.play().catch(() => {});
     return;
   }
+      if (clickedElement.classList.contains("products-grid")) {
+    buttonSound.currentTime = 0;
+    buttonSound.play().catch(() => {});
+    return;
+  }  
 
   const destination = clickedElement.getAttribute("onclick")?.match(/'([^']+)'/)?.[1]
     || clickedElement.getAttribute("href");
@@ -72,6 +83,7 @@ document.addEventListener("click", (event) => {
 
   event.preventDefault();
   event.stopImmediatePropagation();
+  saveMusicTime();
   buttonSound.currentTime = 0;
   buttonSound.play().catch(() => {});
 
@@ -79,32 +91,6 @@ document.addEventListener("click", (event) => {
     window.location.href = destination;
   }, 120);
 }, true);
-
-// async function loadMusic() {
-//     try {
-//         const res = await fetch("https://itunes.apple.com/search?term=pop+hits&limit=20&entity=song&country=us");
-//         const data = await res.json();
-//         const songs = data.results;
-
-//         // Hiển thị danh sách
-//         document.getElementById('products-grid').innerHTML = songs.map((s, i) => `
-//             <div class="product-card">
-//                 <div class="product-image">
-//                     <img src="${s.artworkUrl100}" alt="${s.trackName}">
-//                 </div>
-//                 <div class="product-info">
-//                     <h3>${s.trackName}</h3>
-//                     <p class="product-price">By ${s.artistName}</p>
-//                 </div>
-//             </div>
-//         `).join('');
-//     } catch(e) {
-//         console.error("Lỗi tải BXH");
-//     }
-// }
-
-// window.onload = loadMusic;
-
 
 async function loadMusic() {
     const grid = document.getElementById("products-grid");
@@ -127,10 +113,7 @@ async function loadMusic() {
             const card = document.createElement("a");
 
             card.className = "product-card";
-
-            // Chuyển đến trang detail với trackId
             card.href = `soundtracksdetail.html?id=${song.trackId}`;
-
             card.innerHTML = `
                 <div class="product-image">
                     <img src="${song.artworkUrl100.replace("100x100", "600x600")}"
@@ -145,7 +128,6 @@ async function loadMusic() {
 
             grid.appendChild(card);
         });
-
     } catch (error) {
         console.error("Lỗi tải nhạc:", error);
         grid.textContent = "Cannot load songs.";

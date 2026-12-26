@@ -13,24 +13,20 @@
 
     <main class="music-detail">
 
-        <a class="back-link" href="index.html">
+        <a class="back-link" href="soundtracks.html">
             &larr; Back to menu
         </a>
 
         <section class="track-intro">
-
             <div class="cover-placeholder">
                 <img id="track-cover"
                      src=""
                      alt="Album artwork">
             </div>
-
             <div class="track-heading">
-
                 <span class="track-label">
                     Featured soundtrack
                 </span>
-
                 <h1 id="track-name">Loading...</h1>
 
                 <h2 id="track-artist"></h2>
@@ -38,25 +34,22 @@
                 <div class="track-meta" id="track-meta"></div>
 
             </div>
-
             <button class="play-button"
                     id="play-button"
                     type="button"
                     aria-label="Play track">
                 &#9654;
             </button>
-
         </section>
-
         <!-- Audio của bài hát hiện tại -->
         <audio id="track-audio" preload="none"></audio>
 
     </main>
-
-    <script src="music-detail.js"></script>
 <audio id="background-music" autoplay loop>
   <source src="Limbus_Company_OST_-_Window.mp3" type="audio/mpeg">
 </audio>
+<script src="music-detail.js"></script>
+<script src="music.js"></script>
 
 </body>
 </html>

@@ -4,8 +4,42 @@ const trackId = params.get("id");
 
 const audio = document.getElementById("track-audio");
 const playButton = document.getElementById("play-button");
+const backgroundMusic = document.getElementById("background-music");
 
 let previewUrl = null;
+
+const savedMusicTime = Number(localStorage.getItem("musicTime") || 0);
+
+function saveBackgroundMusicTime() {
+    localStorage.setItem("musicTime", backgroundMusic.currentTime);
+}
+
+function startBackgroundMusic() {
+    const resume = () => {
+        if (
+            Number.isFinite(savedMusicTime) &&
+            savedMusicTime > 0 &&
+            Number.isFinite(backgroundMusic.duration) &&
+            backgroundMusic.duration > 0
+        ) {
+            backgroundMusic.currentTime = savedMusicTime % backgroundMusic.duration;
+        }
+
+        backgroundMusic.play().catch(error => {
+            console.warn("Background music could not start:", error);
+        });
+    };
+
+    if (backgroundMusic.readyState >= 1) {
+        resume();
+    } else {
+        backgroundMusic.addEventListener("loadedmetadata", resume, { once: true });
+    }
+}
+
+backgroundMusic.addEventListener("timeupdate", saveBackgroundMusicTime);
+window.addEventListener("pagehide", saveBackgroundMusicTime);
+startBackgroundMusic();
 
 // Lấy thông tin bài hát
 async function loadTrack() {

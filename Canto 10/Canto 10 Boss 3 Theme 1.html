@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Warden </title>
+    <link rel="stylesheet" href="music-detail.css">
+    <link rel="icon" type="image/x-icon" href="Canto 10 Images/60px-Meursault_Icon.webp">
+</head>
+<body>
+    <main class="music-detail">
+        <a class="back-link" href="CantoX.html">← Back to menu</a>
+
+        <section class="track-intro">
+            <div class="cover-placeholder">
+                <img src="Canto 10 Images/Canto 10 Boss 3 Theme 1.PNG" alt="Replace with album artwork">
+            </div>
+
+            <div class="track-heading">
+                <span class="track-label">Featured soundtrack</span>
+                <h1>Canto 10 Boss 3 Theme 1</h1>
+                <h2>by Studio EIM</h2>
+                <p>"The lot of those who have sinned... is to submit to the order and law as ordained..." - The Warden</p>
+            </div>
+
+            <button class="play-button" id="play-button" type="button" aria-label="Play track">&#9654;</button>
+        </section>
+
+        <section class="description-panel">
+            <span class="track-label">About this track</span>
+            <p class="track-description">"By way of the false god's shard, ye would elect to forsake your duty than surrender to your punishment with due contrition...?"</p><p>"Hearken to me, ye who have sinned..."</p><p>"The lot of those who have sinned... is to submit to the order and law as ordained..."</p><p>"... Ye shall writhe and suffer... in the pain ye have visited upon yourself...!"</p>
+        </section>
+    </main>
+
+<audio id="background-music" autoplay loop>
+  <source src="../Limbus_Company_OST_-_Window.mp3" type="audio/mpeg">
+</audio>
+<audio id="track-audio" preload="metadata">
+    <!-- Replace this source with the track for this detail page. -->
+    <source src="Songs/Limbus Company OST - Canto X Boss 3 Battle Theme 1.mp3" type="audio/mpeg">
+</audio>
+    <script src="music-detail.js"></script>
+    <script src="music.js"></script>
+</body>
+</html>

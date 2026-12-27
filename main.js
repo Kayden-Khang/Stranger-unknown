@@ -1,8 +1,8 @@
 const ANSWER_STORAGE = [
-  { key: 'login_answer_1', defaultValue: 'answer1' },
-  { key: 'login_answer_2', defaultValue: 'answer2' },
-  { key: 'login_answer_3', defaultValue: 'answer3' },
-  { key: 'login_answer_4', defaultValue: 'answer4' }
+  { key: 'login_answer_1', defaultValue: "Gazes" },
+  { key: 'login_answer_2', defaultValue: "Judgement" },
+  { key: 'login_answer_3', defaultValue: "Repent" },
+  { key: 'login_answer_4', defaultValue: "Chains Of Others" },
 ];
 
 const savedAnswers = ANSWER_STORAGE.map(({ key, defaultValue }) => {

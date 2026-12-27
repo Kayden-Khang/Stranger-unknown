@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Sous Chef</title>
+    <link rel="stylesheet" href="music-detail.css">
+    <link rel="icon" type="image/x-icon" href="Canto 10 Images/60px-Meursault_Icon.webp">
+</head>
+<body>
+    <main class="music-detail">
+        <a class="back-link" href="CantoX.html">← Back to menu</a>
+
+        <section class="track-intro">
+            <div class="cover-placeholder">
+                <img src="Canto 10 Images/Canto 10 Battle Theme B.PNG" alt="Replace with album artwork">
+            </div>
+
+            <div class="track-heading">
+                <span class="track-label">Featured soundtrack</span>
+                <h1>Canto 10 Battle Theme B</h1>
+                <h2>by Studio EIM</h2>
+                <p>"I am not a doll, you hear?! I am the Sous Chef, you hear?!" - Doll Chef</p>
+            </div>
+
+            <button class="play-button" id="play-button" type="button" aria-label="Play track">&#9654;</button>
+        </section>
+
+        <section class="description-panel">
+            <span class="track-label">About this track</span>
+            <p class="track-description">"The Golden Cocoon...? I don't know what it is, you hear?"</p><p>"I don't know what a "pupa" is, you hear?"</p><p>"But I've seen that golden twinkle, you hear? I wonder if you're talking about that specialty ingredient in Boucher's storeroom, you hear?"</p><p>"But ingredients in Boucher's meat storage are not for sale, you hear?"</p><p>"Every last bit of them have to go into the soda, you hear?"</p><p>"Let's see if you can be the right substitute, you hear?"</p>
+        </section>
+    </main>
+
+<audio id="background-music" autoplay loop>
+  <source src="../Limbus_Company_OST_-_Window.mp3" type="audio/mpeg">
+</audio>
+<audio id="track-audio" preload="metadata">
+    <!-- Replace this source with the track for this detail page. -->
+    <source src="Songs/Limbus Company OST - Canto X Battle Theme B.mp3" type="audio/mpeg">
+</audio>
+    <script src="music-detail.js"></script>
+    <script src="music.js"></script>
+</body>
+</html>

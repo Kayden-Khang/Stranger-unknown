@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed form of self</title>
+    <link rel="stylesheet" href="music-detail.css">
+    <link rel="icon" type="image/x-icon" href="Canto 10 Images/60px-Meursault_Icon.webp">
+</head>
+<body>
+    <main class="music-detail">
+        <a class="back-link" href="CantoX.html">← Back to menu</a>
+
+        <section class="track-intro">
+            <div class="cover-placeholder">
+                <img src="Canto 10 Images/Canto 10 Boss 5 Theme 1.PNG" alt="Replace with album artwork">
+            </div>
+
+            <div class="track-heading">
+                <span class="track-label">Featured soundtrack</span>
+                <h1>Canto 10 Boss 5 Theme 1</h1>
+                <h2>by Studio EIM</h2>
+                <p>"So why must I endure... this crushing hunger?" - The Completed One</p>
+
+            </div>
+
+            <button class="play-button" id="play-button" type="button" aria-label="Play track">&#9654;</button>
+        </section>
+
+        <section class="description-panel">
+            <span class="track-label">About this track</span>
+            <p class="track-description">"Yes, you're right."</p><p>"Your words bring back another vivid memory. This one you didn't mention."</p><p>"When I followed you, you would sometimes turn to look at me. And when our eyes met..."</p><p>"There was no pain at all."</p><p>"It made me... very happy. I enjoyed our adventure so much that I'd even forgotten my hunger."</p><p>"... I could follow you now, but it's too late. This hunger would not disappear."</p><p>"Nor would the hopes and expectations of the Rouges fade away."</p><p>"If this hunger is to be appeased... I must devour everything here. Even the place you seek above, I must devour."</p><p>"Why don't you remain here with me once more, strangers?"</p>
+        </section>
+    </main>
+
+<audio id="background-music" autoplay loop>
+  <source src="../Limbus_Company_OST_-_Window.mp3" type="audio/mpeg">
+</audio>
+<audio id="track-audio" preload="metadata">
+    <!-- Replace this source with the track for this detail page. -->
+    <source src="Songs/Limbus Company OST - Canto X Boss 5 Battle Theme 1.mp3" type="audio/mpeg">
+</audio>
+    <script src="music-detail.js"></script>
+    <script src="music.js"></script>
+</body>
+</html>

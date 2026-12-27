@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiences.</title>
+    <link rel="stylesheet" href="music-detail.css">
+    <link rel="icon" type="image/x-icon" href="Canto 10 Images/60px-Meursault_Icon.webp">
+</head>
+<body>
+    <main class="music-detail">
+        <a class="back-link" href="CantoX.html">← Back to menu</a>
+
+        <section class="track-intro">
+            <div class="cover-placeholder">
+                <img src="Canto 10 Images/Canto 10 Boss 5 Theme 2.PNG" alt="Replace with album artwork">
+            </div>
+
+            <div class="track-heading">
+                <span class="track-label">Featured soundtrack</span>
+                <h1>Canto 10 Boss 5 Theme 2</h1>
+                <h2>by Studio EIM</h2>
+                <p>"So why must I endure... this crushing hunger?" - The Completed One</p>
+            </div>
+
+            <button class="play-button" id="play-button" type="button" aria-label="Play track">&#9654;</button>
+        </section>
+
+        <section class="description-panel">
+            <span class="track-label">About this track</span>
+            <p class="track-description">"Meursault, Dante... What am I?"</p><p>"What is my nature? Why did I have to be born this way?"</p><p>"Am I memory, or experience?</p><p>"... I already know the answer. Look at me, gobbling up everything... "Experience" must be what I am."</p>
+        </section>
+    </main>
+
+<audio id="background-music" autoplay loop>
+  <source src="../Limbus_Company_OST_-_Window.mp3" type="audio/mpeg">
+</audio>
+<audio id="track-audio" preload="metadata">
+    <!-- The Boss 5 Theme 2 MP3 is not present in Songs yet. -->
+</audio>
+    <script src="music-detail.js"></script>
+    <script src="music.js"></script>
+</body>
+</html>

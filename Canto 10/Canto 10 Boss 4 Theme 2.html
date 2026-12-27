@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time passed by with a considerable amount.</title>
+    <link rel="stylesheet" href="music-detail.css">
+    <link rel="icon" type="image/x-icon" href="Canto 10 Images/60px-Meursault_Icon.webp">
+</head>
+<body>
+    <main class="music-detail">
+        <a class="back-link" href="CantoX.html">← Back to menu</a>
+
+        <section class="track-intro">
+            <div class="cover-placeholder">
+                <img src="Canto 10 Images/Canto 10 Boss 4 Theme 2.PNG" alt="Replace with album artwork">
+            </div>
+
+            <div class="track-heading">
+                <span class="track-label">Featured soundtrack</span>
+                <h1>Canto 10 Boss 4 Theme 2</h1>
+                <h2>by Studio EIM</h2>
+                <p>"Where order falls, only barbarism will remain." - The Chaplain</p>
+            </div>
+
+            <button class="play-button" id="play-button" type="button" aria-label="Play track">&#9654;</button>
+        </section>
+
+        <section class="description-panel">
+            <span class="track-label">About this track</span>
+            <p class="track-description">"Meursault, O Sinful One. There is an easy way to end that pain."</p><p>"Regret. Repent."</p><p>"Your mother is enjoying a fleeting respite in that room."</p><p>"Open that door again, and your sin will repeat."</p><p>"Leave the door shut if you have even a trace of regret in your heart. Stop where you are. Repent."</p><p>"So, in the end... You choose that interminable suffering once again."</p>
+    </main>
+
+<audio id="background-music" autoplay loop>
+  <source src="../Limbus_Company_OST_-_Window.mp3" type="audio/mpeg">
+</audio>
+<audio id="track-audio" preload="metadata">
+    <!-- Replace this source with the track for this detail page. -->
+    <source src="Songs/Limbus Company OST - Canto X Boss 4 Battle Theme 2.mp3" type="audio/mpeg">
+</audio>
+    <script src="music-detail.js"></script>
+    <script src="music.js"></script>
+</body>
+</html>

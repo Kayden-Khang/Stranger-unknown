@@ -28,6 +28,27 @@ body {
   position: relative;
 }
 
+.side-eye {
+  position: fixed;
+  top: 50%;
+  z-index: 1;
+  width: clamp(100px, 14vw, 220px);
+  height: auto;
+  opacity: 0.85;
+  pointer-events: none;
+  user-select: none;
+  transform: translateY(-50%);
+}
+
+.side-eye-left {
+  left: 12px;
+}
+
+.side-eye-right {
+  right: 12px;
+  transform: translateY(-50%) scaleX(-1);
+}
+
 .page-container {
   max-width: 1200px;
   margin: 0 auto;
@@ -150,6 +171,18 @@ body {
 @media (max-width: 768px) {
   body {
     padding: 100px 18px 18px;
+  }
+
+  .side-eye {
+    width: clamp(72px, 20vw, 120px);
+  }
+
+  .side-eye-left {
+    left: 4px;
+  }
+
+  .side-eye-right {
+    right: 4px;
   }
 
   .header-section {
